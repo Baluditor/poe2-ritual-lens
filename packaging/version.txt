@@ -1,0 +1,12 @@
+VSVersionInfo(
+    ffi=FixedFileInfo(filevers=VERSION_TUPLE, prodvers=VERSION_TUPLE,
+                      mask=0x3f, flags=0x0, OS=0x40004, fileType=0x1, subtype=0x0, date=(0, 0)),
+    kids=[StringFileInfo([StringTable('040904B0', [
+        StringStruct('FileDescription', 'Ritual Lens'),
+        StringStruct('FileVersion', 'VERSION_TEXT'),
+        StringStruct('InternalName', 'Ritual Lens'),
+        StringStruct('OriginalFilename', 'Ritual Lens.exe'),
+        StringStruct('ProductName', 'Ritual Lens'),
+        StringStruct('ProductVersion', 'VERSION_TEXT')
+    ])]), VarFileInfo([VarStruct('Translation', [1033, 1200])])]
+)
