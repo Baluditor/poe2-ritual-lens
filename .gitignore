@@ -1,0 +1,11 @@
+.work/
+previews/
+build/
+dist/
+release/
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.spec
+*.tmp
